@@ -1,0 +1,12 @@
+# Diz ao build (Cloud Native Buildpacks, no launchpad) que isto é um site estático servido pelo nginx.
+[_]
+schema-version = "0.2"
+
+[[io.buildpacks.build.env]]
+name = "BP_WEB_SERVER"
+value = "nginx"
+
+# Pasta com os arquivos do site (index.html na raiz dela).
+[[io.buildpacks.build.env]]
+name = "BP_WEB_SERVER_ROOT"
+value = "public"
